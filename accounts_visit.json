@@ -1,122 +1,417 @@
 [
   {
-    "uid": 4752918438,
-    "password": "S_BYSTARGMR_Ei3eV5Fb",
-    "account_id": "15522462758",
-    "name": "SG_LIKE⁴²⁵²",
+    "uid": "8586787500",
+    "password": "STARty58cAd5Xp9X",
+    "account_id": "19477689891"
+  },
+  {
+    "uid": "8586787568",
+    "password": "STAR28C9h0WMYGE2",
+    "account_id": "19477690015"
+  },
+  {
+    "uid": "8586787620",
+    "password": "STARwuDIbpnREYix",
+    "account_id": "19477690173"
+  },
+  {
+    "uid": "8586787664",
+    "password": "STARdm4XuAqC1RFP",
+    "account_id": "19477690373"
+  },
+  {
+    "uid": "8586788911",
+    "password": "STARcf0Jn8toyWdY",
+    "account_id": "19477691904"
+  },
+  {
+    "uid": "8586789011",
+    "password": "STARzAqstx2LMSRJ",
+    "account_id": "19477692113"
+  },
+  {
+    "uid": "8586789125",
+    "password": "STARo8N5CmaHKA4L",
+    "account_id": "19477692288"
+  },
+  {
+    "uid": "8586789216",
+    "password": "STARYz3NquMzRKOH",
+    "account_id": "19477692466"
+  },
+  {
+    "uid": "8586789837",
+    "password": "STAR0h2eonkpNXra",
+    "account_id": "19477693955"
+  },
+  {
+    "uid": "8586789922",
+    "password": "STARTRpj70VbAZcS",
+    "account_id": "19477694157"
+  },
+  {
+    "uid": "8586789986",
+    "password": "STARg5MDTmtfr8Xf",
+    "account_id": "19477694372"
+  },
+  {
+    "uid": "8586790078",
+    "password": "STARnbSjM0NUCDGP",
+    "account_id": "19477694568"
+  },
+  {
+    "uid": "8586790660",
+    "password": "STARmQZzG9VMGDPA",
+    "account_id": "19477696154"
+  },
+  {
+    "uid": "8586790719",
+    "password": "STARTOj5ULUEs8Jk",
+    "account_id": "19477696363"
+  },
+  {
+    "uid": "8586793426",
+    "password": "STARn6BBDON5UZSi",
+    "account_id": "19477700924"
+  },
+  {
+    "uid": "8586792717",
+    "password": "STARULREaAzb5Wwa",
+    "account_id": "19477701029"
+  },
+  {
+    "uid": "8586793530",
+    "password": "STARZmh7UzWi6E3W",
+    "account_id": "19477701183"
+  },
+  {
+    "uid": "8586793529",
+    "password": "STARQ3f97U8Eyz7s",
+    "account_id": "19477701237"
+  },
+  {
+    "uid": "8586794247",
+    "password": "STARkBlv06svTL0S",
+    "account_id": "19477702467"
+  },
+  {
+    "uid": "8645834112",
+    "password": "STARiCh9PfZgTKm0",
+    "account_id": "19622709834",
+    "name": "STAR_G9PSA",
     "region": "IND",
-    "date_created": "2026-04-27 08:12:06",
-    "thread_id": 2
-  }, 
+    "status": "ACTIVE"
+  },
   {
-    "uid": "7510203802",
-    "password": "STARRR_STAR_SEKR",
-    "name": "STARGV⁷⁵⁶⁸",
-    "account_id": "17829969826",
+    "uid": "8645834808",
+    "password": "STARCdjBKM4DZoA0",
+    "account_id": "19622710847",
+    "name": "STAR_Y139D",
     "region": "IND",
-    "jwt_token": "eyJhbGciOiJIUzI1NiIs...",
-    "created_at": "2026-09-05T16:18:09.933315",
-    "thread_id": "8"
+    "status": "ACTIVE"
   },
   {
-    "uid": "7510203766",
-    "password": "STARRR_STAR_ICKL",
-    "name": "STARGV⁴¹²¹",
-    "account_id": "17829969827",
+    "uid": "8645835009",
+    "password": "STARKuJvfmnpXAQA",
+    "account_id": "19622711327",
+    "name": "STAR_VE04X",
     "region": "IND",
-    "jwt_token": "eyJhbGciOiJIUzI1NiIs...",
-    "created_at": "2026-09-05T16:18:09.955005",
-    "thread_id": "2"
+    "status": "ACTIVE"
   },
   {
-    "uid": "7510204102",
-    "password": "STARRR_STAR_NSJG",
-    "name": "STARGV¹²⁴⁵",
-    "account_id": "17829969944",
+    "uid": "8645834231",
+    "password": "STARXGvNuiNXyyiM",
+    "account_id": "19622710060",
+    "name": "STAR_Z6ZBK",
     "region": "IND",
-    "jwt_token": "eyJhbGciOiJIUzI1NiIs...",
-    "created_at": "2026-09-05T16:18:10.132548",
-    "thread_id": "7"
+    "status": "ACTIVE"
   },
   {
-    "uid": "4662139059",
-    "password": "IJX64OT710GFL6P1141QSAINHTDMA2YL9KE7UV2QBEZ8DQGUUATUQJHSWVV54PJK",
-    "account_id": "15168592917",
-    "name": "TwiXㅤzx̌7",
+    "uid": "8645835260",
+    "password": "STARLgpBG2yfZuxd",
+    "account_id": "19622711669",
+    "name": "STAR_1D1QR",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645834449",
+    "password": "STARRyHFI6E9dXY0",
+    "account_id": "19622710707",
+    "name": "STAR_0D9O5",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645834579",
+    "password": "STARFCkLeJoVH7Eq",
+    "account_id": "19622710660",
+    "name": "STAR_VFL3H",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645835868",
+    "password": "STARd50RjsfvGK2o",
+    "account_id": "19622712966",
+    "name": "STAR_0C0U7",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645835398",
+    "password": "STARIhtTvh8I98Vo",
+    "account_id": "19622712122",
+    "name": "STAR_J0CXG",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645836087",
+    "password": "STARm8bxpiyRYzWd",
+    "account_id": "19622713451",
+    "name": "STAR_B4SNH",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645835699",
+    "password": "STARR1fcLOT74xf4",
+    "account_id": "19622712848",
+    "name": "STAR_76Z8H",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645835842",
+    "password": "STAReAJ2qLpL125s",
+    "account_id": "19622713054",
+    "name": "STAR_03CKR",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645836727",
+    "password": "STARYbGNRiYYWqZ3",
+    "account_id": "19622714883",
+    "name": "STAR_3GNX6",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645837235",
+    "password": "STARRE8L2Vknhskm",
+    "account_id": "19622715647",
+    "name": "STAR_NHBM1",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645836813",
+    "password": "STARzTJIDV1HV1hA",
+    "account_id": "19622715138",
+    "name": "STAR_OU6GA",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645837506",
+    "password": "STARdKcl35EozIpA",
+    "account_id": "19622716211",
+    "name": "STAR_MSDQX",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645836517",
+    "password": "STARH9IlCsPNvWL0",
+    "account_id": "19622714418",
+    "name": "STAR_2WM7Y",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645837461",
+    "password": "STARKxTXFqXwTFXt",
+    "account_id": "19622716249",
+    "name": "STAR_RIQUE",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645837087",
+    "password": "STARYE5A47abpydu",
+    "account_id": "19622715505",
+    "name": "STAR_VV8YH",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645837255",
+    "password": "STAR0LrpXNXDSM1q",
+    "account_id": "19622716254",
+    "name": "STAR_SVCXL",
+    "region": "IND",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645845710",
+    "password": "STARyet1xCgA4w1a",
+    "account_id": "19622730831",
+    "name": "STAR_55DH6",
     "region": "BR",
-    "Level": 31,
-    "date_created": ""
+    "status": "ACTIVE"
   },
   {
-    "uid": "5452910834",
-    "password": "caf0bb86cdad3985a3360b2bded1267a0e5b44276c750a807d4289a307b9c50a",
-    "account_id": "16274078526",
-    "name": "STK-fStaTwXk",
+    "uid": "8645845994",
+    "password": "STARpx0w9lVWbPEo",
+    "account_id": "19622731232",
+    "name": "STAR_7RK0N",
     "region": "BR",
-    "Level": 31,
-    "date_created": ""
+    "status": "ACTIVE"
   },
   {
-    "uid": "5067176195",
-    "password": "2HBHLA7IZNL9MXZ2QFQUVTG85K6I8YOPAZHOED6TG11H28CSA9EGHV318EXNGC8Z",
-    "account_id": "15891387592",
-    "name": "storcktec",
+    "uid": "8645845826",
+    "password": "STARDYnu6jaW2dWy",
+    "account_id": "19622731021",
+    "name": "STAR_GLNV6",
     "region": "BR",
-    "Level": 31,
-    "date_created": ""
+    "status": "ACTIVE"
   },
   {
-    "uid": "5986173646",
-    "password": "9521d69ec9fd61b571738632c1cee68e56cd9b5f7de81c3fd706b74cfe646b8a",
-    "account_id": "16744505443",
-    "name": "NO65-tNcvX",
+    "uid": "8645846037",
+    "password": "STARZq8AoFrZydEz",
+    "account_id": "19622731530",
+    "name": "STAR_ROCZ5",
     "region": "BR",
-    "Level": 31,
-    "date_created": ""
+    "status": "ACTIVE"
   },
   {
-    "uid": 4641833615,
-    "password": "S_WMGI4_BY_STAR_GMR_W9L05",
-    "account_id": "15068175915",
-    "name": "SG_LIKE¹¹⁹¹²",
-    "region": "BD",
-    "date_created": "2026-03-15 10:05:52",
-    "thread_id": 4
+    "uid": "8645846736",
+    "password": "STAR3mqKqjufQCl2",
+    "account_id": "19622732533",
+    "name": "STAR_MN4QA",
+    "region": "BR",
+    "status": "ACTIVE"
   },
   {
-    "uid": 4641833611,
-    "password": "S_B8AVE_BY_STAR_GMR_KQL7F",
-    "account_id": "15068175965",
-    "name": "SG_LIKE⁰²⁴²²",
-    "region": "BD",
-    "date_created": "2026-03-15 10:05:52",
-    "thread_id": 10
+    "uid": "8645846160",
+    "password": "STAR5uT98rBkUwuo",
+    "account_id": "19622731857",
+    "name": "STAR_A7GBJ",
+    "region": "BR",
+    "status": "ACTIVE"
   },
   {
-    "uid": 4641833609,
-    "password": "S_CZN96_BY_STAR_GMR_T2YS4",
-    "account_id": "15068176073",
-    "name": "SG_LIKE⁵⁷⁷⁶⁰",
-    "region": "BD",
-    "date_created": "2026-03-15 10:05:52",
-    "thread_id": 9
+    "uid": "8645847257",
+    "password": "STARUBDI2TXg75FJ",
+    "account_id": "19622733197",
+    "name": "STAR_Q0Q9U",
+    "region": "BR",
+    "status": "ACTIVE"
   },
   {
-    "uid": 4641833612,
-    "password": "S_5DMW3_BY_STAR_GMR_WW7WG",
-    "account_id": "15068175921",
-    "name": "SG_LIKE⁶⁴³⁸²",
-    "region": "BD",
-    "date_created": "2026-03-15 10:05:52",
-    "thread_id": 1
+    "uid": "8645846307",
+    "password": "STARd6I40P9kEuT6",
+    "account_id": "19622732400",
+    "name": "STAR_66NE4",
+    "region": "BR",
+    "status": "ACTIVE"
   },
   {
-    "uid": 4641833598,
-    "password": "S_WYAC4_BY_STAR_GMR_1Y3UO",
-    "account_id": "15068175989",
-    "name": "SG_LIKE⁵⁵¹⁵⁷",
-    "region": "BD",
-    "date_created": "2026-03-15 10:05:52",
-    "thread_id": 6
+    "uid": "8645847472",
+    "password": "STARh9M4kK4EnKI2",
+    "account_id": "19622733450",
+    "name": "STAR_UPABC",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645846765",
+    "password": "STARbbYSg5d6jVEa",
+    "account_id": "19622732766",
+    "name": "STAR_BCU7F",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645847177",
+    "password": "STARE7iDYzhg0pdG",
+    "account_id": "19622733350",
+    "name": "STAR_UBODV",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645848177",
+    "password": "STARqYWdF9fYC539",
+    "account_id": "19622734403",
+    "name": "STAR_LXF9Q",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645848080",
+    "password": "STARvEe1Sux8omY8",
+    "account_id": "19622734665",
+    "name": "STAR_67OX9",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645847923",
+    "password": "STARTpA8UYboUhoT",
+    "account_id": "19622734532",
+    "name": "STAR_PGQ3W",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645849233",
+    "password": "STARYP7pSsAj6PDn",
+    "account_id": "19622735911",
+    "name": "STAR_0U57Y",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645848602",
+    "password": "STARN6VlsRWAXeX7",
+    "account_id": "19622735188",
+    "name": "STAR_FVXOD",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645848782",
+    "password": "STARq4XTnKr9jyAw",
+    "account_id": "19622735497",
+    "name": "STAR_0XC82",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645848994",
+    "password": "STARkypc1DM9638q",
+    "account_id": "19622735857",
+    "name": "STAR_071GN",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645849549",
+    "password": "STARhlCjgF6vsAtY",
+    "account_id": "19622736710",
+    "name": "STAR_W2RFI",
+    "region": "BR",
+    "status": "ACTIVE"
+  },
+  {
+    "uid": "8645849308",
+    "password": "STARWFIqpI9dsJcZ",
+    "account_id": "19622736409",
+    "name": "STAR_N6ZYU",
+    "region": "BR",
+    "status": "ACTIVE"
   }
 ]
